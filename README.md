@@ -1,10 +1,34 @@
-# Olá, sou Nathanael Messias da Silva
+<p align="center">
+  <img src="./banner.svg" alt="Nathanael Messias da Silva — desenvolvimento de software" width="100%">
+</p>
 
-Desenvolvo projetos desktop em Python e assistentes locais.
+<h1 align="center">Olá, sou Nathanael Messias da Silva 👋</h1>
 
-## Projetos
+<p align="center">
+  Desenvolvo aplicações desktop em Python e projetos com inteligência artificial local.
+</p>
 
-- [Aurora](https://github.com/nathanmessias315-hub/Aurora) — assistente desktop com histórico local e integração com Wikipédia.
-- [Nomad](https://github.com/nathanmessias315-hub/Nomad) — consulta à Wikipédia offline com Kiwix e Ollama.
+<p align="center">
+  <a href="https://www.instagram.com/nathanael.messias/"><strong>Instagram</strong></a>
+  ·
+  <a href="https://github.com/nathanmessias315-hub"><strong>GitHub</strong></a>
+</p>
 
-Os downloads estarão disponíveis na seção Releases de cada projeto após a publicação.
+## Projetos em destaque
+
+| Projeto | Descrição | Downloads |
+| --- | --- | --- |
+| [Aurora](https://github.com/nathanmessias315-hub/Aurora) | Assistente desktop com histórico local e integração com Ollama e Wikipédia. | [Releases](https://github.com/nathanmessias315-hub/Aurora/releases) |
+| [Nomad](https://github.com/nathanmessias315-hub/Nomad) | Consulta à Wikipédia offline com Kiwix e respostas via Ollama. | [Releases](https://github.com/nathanmessias315-hub/Nomad/releases) |
+
+## Tecnologias
+
+Python · Qt (PySide6 e PyQt6) · SQLite · Ollama · Kiwix · Git
+
+## Contato
+
+Para acompanhar meu trabalho, visite o [Instagram](https://www.instagram.com/nathanael.messias/). Para sugestões sobre os projetos, abra uma issue no repositório correspondente.
+
+---
+
+Os projetos estão em versões preliminares e usam a licença MIT para o código.

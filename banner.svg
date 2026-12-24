@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Nathanael Messias da Silva</title>
+<desc id="desc">Banner de apresentação com formas geométricas em azul e verde sobre fundo escuro.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08111f"/><stop offset=".55" stop-color="#101e35"/><stop offset="1" stop-color="#12384a"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#23d6bc" stop-opacity=".28"/><stop offset="1" stop-color="#23d6bc" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#8df5e1"/><stop offset=".5" stop-color="#46a7ea"/><stop offset="1" stop-color="#6665d9"/></linearGradient>
+  <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#64e5dc" stop-opacity=".5"/><stop offset="1" stop-color="#4278dc" stop-opacity=".08"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a6c7e0" stroke-opacity=".065"/></pattern>
+  <clipPath id="clip"><rect width="1200" height="360" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="360" fill="url(#bg)"/>
+<rect width="1200" height="360" fill="url(#grid)"/>
+<ellipse cx="1000" cy="174" rx="310" ry="230" fill="url(#glow)"/>
+<g fill="none" stroke="url(#edge)" opacity=".33">
+ <ellipse cx="1000" cy="180" rx="215" ry="74" transform="rotate(-29 1000 180)"/>
+ <ellipse cx="1000" cy="180" rx="235" ry="85" transform="rotate(-29 1000 180)"/>
+ <ellipse cx="1000" cy="180" rx="255" ry="96" transform="rotate(-29 1000 180)"/>
+ <ellipse cx="1000" cy="180" rx="275" ry="108" transform="rotate(-29 1000 180)"/>
+ <ellipse cx="1000" cy="180" rx="295" ry="120" transform="rotate(-29 1000 180)"/>
+</g>
+<g stroke="url(#edge)" stroke-width="1.4" stroke-linejoin="round">
+ <path d="M1003 52 1120 119 1003 187 886 119Z" fill="url(#glass)"/>
+ <path d="M886 119 1003 187 1003 306 886 238Z" fill="#16354d" fill-opacity=".84"/>
+ <path d="M1003 187 1120 119 1120 238 1003 306Z" fill="#174d60" fill-opacity=".8"/>
+ <path d="M1003 76 1098 130 1003 185 908 130Z" fill="url(#glass)"/>
+ <path d="M908 155 1003 210 1098 155 M908 178 1003 233 1098 178 M908 201 1003 256 1098 201 M908 224 1003 279 1098 224" fill="none" opacity=".65"/>
+ <path d="M929 105 1024 160 M952 91 1047 146 M975 77 1070 132 M929 143 1024 89 M952 157 1047 103 M975 170 1070 116" fill="none" opacity=".55"/>
+</g>
+<g fill="#75e7d7"><circle cx="843" cy="222" r="3"/><circle cx="1143" cy="75" r="3"/><circle cx="1086" cy="306" r="2"/></g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <rect x="56" y="57" width="30" height="3" rx="1.5" fill="#60e4cf"/>
+ <text x="96" y="65" font-size="13" font-weight="700" letter-spacing="3" fill="#81e8d5">PORTFÓLIO DE DESENVOLVIMENTO</text>
+ <text x="54" y="143" font-size="49" font-weight="700" letter-spacing="-1.8" fill="#f3f7fc">Nathanael Messias da Silva</text>
+ <text x="57" y="190" font-size="23" fill="#b9cce0">Desenvolvimento de software</text>
+ <path d="M57 219H711" stroke="#7d9bb6" stroke-opacity=".25"/>
+ <text x="57" y="254" font-size="16" letter-spacing="1.1" fill="#8da8c2">PYTHON  ·  APLICAÇÕES DESKTOP  ·  IA LOCAL</text>
+ <text x="57" y="311" font-size="15" fill="#64ddc8">github.com/nathanmessias315-hub</text>
+</g>
+</g>
+</svg>
